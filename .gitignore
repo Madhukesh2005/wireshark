@@ -1,0 +1,5 @@
+node_modules/
+certs/localhost-key.pem
+certs/localhost-cert.pem
+*.pcap
+*.pcapng
